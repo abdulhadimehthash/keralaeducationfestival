@@ -1,298 +1,438 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kerala Education Festival — Coming Soon</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;900&family=Barlow:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Kerala Education Festival - The biggest celebration of education, learning, and innovation in Kerala. Coming soon.">
+  <meta name="keywords" content="Kerala Education Festival, Education, Festival, Kerala, Learning, Innovation, Students, Educators">
+  <meta name="author" content="Kerala Education Festival">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kerala Education Festival — Coming Soon">
+  <meta property="og:description" content="Kerala's biggest celebration of education is on its way. Something extraordinary is being built.">
+  <meta property="og:image" content="LOGO@300x.png">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kerala Education Festival — Coming Soon">
+  <meta name="twitter:description" content="Kerala's biggest celebration of education is on its way. Something extraordinary is being built.">
+  <meta name="twitter:image" content="LOGO@300x.png">
 
-  :root {
-    --green: #1a7a40;
-    --gold: #D4A017;
-    --red: #E84040;
-    --blue: #3B82C4;
-    --white: #ffffff;
-    --white-60: rgba(255,255,255,0.6);
-  }
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="LOGO@300x.png">
+  <link rel="apple-touch-icon" href="LOGO@300x.png">
 
-  html, body {
-    height: 100%;
-    background: var(--green);
-    color: var(--white);
-    font-family: 'Barlow', sans-serif;
-    overflow: hidden;
-  }
+  <title>Kerala Education Festival — Coming Soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;900&family=Barlow:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  .bg-layer {
-    position: fixed;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 0;
-  }
-  .bg-word {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 900;
-    font-size: clamp(120px, 22vw, 280px);
-    color: transparent;
-    -webkit-text-stroke: 1.5px rgba(255,255,255,0.1);
-    white-space: nowrap;
-    letter-spacing: -4px;
-    line-height: 0.9;
-    text-align: center;
-    animation: floatBg 8s ease-in-out infinite;
-  }
-  @keyframes floatBg {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-12px); }
-  }
+    :root {
+      --green: #1a7a40;
+      --gold: #D4A017;
+      --red: #E84040;
+      --blue: #3B82C4;
+      --white: #ffffff;
+      --white-60: rgba(255, 255, 255, 0.6);
+    }
 
-  .accent-dot {
-    position: fixed;
-    border-radius: 50%;
-    opacity: 0.12;
-    pointer-events: none;
-    z-index: 0;
-  }
-  .d1 { width: 300px; height: 300px; background: var(--gold); top: -80px; right: -60px; }
-  .d2 { width: 200px; height: 200px; background: var(--blue); bottom: -60px; left: 30%; }
-  .d3 { width: 160px; height: 160px; background: var(--red); top: 40%; right: 10%; }
+    html,
+    body {
+      height: 100%;
+      background: var(--green);
+      color: var(--white);
+      font-family: 'Barlow', sans-serif;
+      overflow: hidden;
+    }
 
-  .page {
-    position: relative;
-    z-index: 1;
-    height: 100vh;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr auto;
-    padding: clamp(2rem, 5vw, 4rem);
-    gap: 2rem;
-  }
+    .bg-layer {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
 
-  .left {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 2rem;
-    animation: slideUp 0.9s cubic-bezier(0.16,1,0.3,1) both;
-  }
-  @keyframes slideUp {
-    from { opacity: 0; transform: translateY(40px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
+    .bg-word {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(120px, 22vw, 280px);
+      color: transparent;
+      -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.1);
+      white-space: nowrap;
+      letter-spacing: -4px;
+      line-height: 0.9;
+      text-align: center;
+      animation: floatBg 8s ease-in-out infinite;
+    }
 
-  .logo-grid {
-    display: grid;
-    grid-template-columns: repeat(3, clamp(44px, 6vw, 72px));
-    grid-template-rows: repeat(3, clamp(44px, 6vw, 72px));
-    gap: clamp(3px, 0.5vw, 6px);
-    width: fit-content;
-  }
-  .ring {
-    border-radius: 50%;
-    position: relative;
-    animation: popIn 0.5s cubic-bezier(0.34,1.56,0.64,1) both;
-  }
-  .ring::after {
-    content: '';
-    position: absolute;
-    inset: 27%;
-    border-radius: 50%;
-    background: var(--green);
-  }
-  .r-gold { background: var(--gold); }
-  .r-red  { background: var(--red); }
-  .r-blue { background: var(--blue); }
-  .ring:nth-child(1) { animation-delay: 0.10s; }
-  .ring:nth-child(2) { animation-delay: 0.15s; }
-  .ring:nth-child(3) { animation-delay: 0.20s; }
-  .ring:nth-child(4) { animation-delay: 0.25s; }
-  .ring:nth-child(5) { animation-delay: 0.30s; }
-  .ring:nth-child(6) { animation-delay: 0.35s; }
-  .ring:nth-child(7) { animation-delay: 0.40s; }
-  .ring:nth-child(8) { animation-delay: 0.45s; }
-  .ring:nth-child(9) { animation-delay: 0.50s; }
-  @keyframes popIn {
-    from { opacity: 0; transform: scale(0.3); }
-    to   { opacity: 1; transform: scale(1); }
-  }
+    @keyframes floatBg {
 
-  .event-title {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 500;
-    font-size: clamp(3.5rem, 9vw, 7rem);
-    line-height: 0.85;
-    letter-spacing: 0px;
-    text-transform: uppercase;
-    animation: slideUp 0.9s 0.2s cubic-bezier(0.16,1,0.3,1) both;
-  }
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
 
-  .right {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 2rem;
-    padding-left: clamp(1rem, 3vw, 3rem);
-    border-left: 1px solid rgba(255,255,255,0.15);
-    animation: slideUp 0.9s 0.1s cubic-bezier(0.16,1,0.3,1) both;
-  }
+      50% {
+        transform: translateY(-12px);
+      }
+    }
 
-  .badge {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 700;
-    font-size: 0.75rem;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    color: var(--white-60);
-    border: 1px solid rgba(255,255,255,0.25);
-    padding: 6px 18px;
-    border-radius: 999px;
-  }
+    .accent-dot {
+      position: fixed;
+      border-radius: 50%;
+      opacity: 0.12;
+      pointer-events: none;
+      z-index: 0;
+    }
 
-  .headline {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 900;
-    font-size: clamp(3rem, 8vw, 7.5rem);
-    line-height: 0.9;
-    text-transform: uppercase;
-    letter-spacing: -2px;
-  }
-  .headline .muted { color: var(--white-60); }
+    .d1 {
+      width: 300px;
+      height: 300px;
+      background: var(--gold);
+      top: -80px;
+      right: -60px;
+    }
 
-  .description {
-    font-size: clamp(0.9rem, 1.2vw, 1.05rem);
-    line-height: 1.7;
-    color: var(--white-60);
-    max-width: 380px;
-  }
+    .d2 {
+      width: 200px;
+      height: 200px;
+      background: var(--blue);
+      bottom: -60px;
+      left: 30%;
+    }
 
-  .domain-link {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-weight: 700;
-    font-size: clamp(1rem, 1.5vw, 1.3rem);
-    letter-spacing: 1px;
-    color: var(--white);
-    text-decoration: none;
-    border-bottom: 1.5px solid rgba(255,255,255,0.4);
-    padding-bottom: 2px;
-    transition: border-color 0.2s;
-  }
-  .domain-link:hover { border-color: white; }
+    .d3 {
+      width: 160px;
+      height: 160px;
+      background: var(--red);
+      top: 40%;
+      right: 10%;
+    }
 
-  .bottom {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-top: 1px solid rgba(255,255,255,0.15);
-    padding-top: 1.5rem;
-    animation: slideUp 0.9s 0.3s cubic-bezier(0.16,1,0.3,1) both;
-  }
-
-  .insta-link {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: var(--white-60);
-    font-size: 0.9rem;
-    font-weight: 500;
-    transition: color 0.2s;
-  }
-  .insta-link:hover { color: white; }
-  .insta-icon {
-    width: 28px;
-    height: 28px;
-    border: 1.5px solid rgba(255,255,255,0.4);
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .insta-icon svg { width: 14px; height: 14px; fill: currentColor; }
-
-  .footer-note {
-    font-size: 0.8rem;
-    color: rgba(255,255,255,0.35);
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-weight: 500;
-  }
-
-  @media (max-width: 680px) {
-    html, body { overflow: auto; }
     .page {
-      grid-template-columns: 1fr;
-      grid-template-rows: auto auto auto;
-      height: auto;
-      min-height: 100vh;
+      position: relative;
+      z-index: 1;
+      height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr auto;
+      padding: clamp(2rem, 5vw, 4rem);
+      gap: 2rem;
     }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 2rem;
+      animation: slideUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, clamp(44px, 6vw, 72px));
+      grid-template-rows: repeat(3, clamp(44px, 6vw, 72px));
+      gap: clamp(3px, 0.5vw, 6px);
+      width: fit-content;
+    }
+
+    .ring {
+      border-radius: 50%;
+      position: relative;
+      animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+
+    .ring::after {
+      content: '';
+      position: absolute;
+      inset: 27%;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .r-gold {
+      background: var(--gold);
+    }
+
+    .r-red {
+      background: var(--red);
+    }
+
+    .r-blue {
+      background: var(--blue);
+    }
+
+    .ring:nth-child(1) {
+      animation-delay: 0.10s;
+    }
+
+    .ring:nth-child(2) {
+      animation-delay: 0.15s;
+    }
+
+    .ring:nth-child(3) {
+      animation-delay: 0.20s;
+    }
+
+    .ring:nth-child(4) {
+      animation-delay: 0.25s;
+    }
+
+    .ring:nth-child(5) {
+      animation-delay: 0.30s;
+    }
+
+    .ring:nth-child(6) {
+      animation-delay: 0.35s;
+    }
+
+    .ring:nth-child(7) {
+      animation-delay: 0.40s;
+    }
+
+    .ring:nth-child(8) {
+      animation-delay: 0.45s;
+    }
+
+    .ring:nth-child(9) {
+      animation-delay: 0.50s;
+    }
+
+    @keyframes popIn {
+      from {
+        opacity: 0;
+        transform: scale(0.3);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .event-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 500;
+      font-size: clamp(3.5rem, 9vw, 7rem);
+      line-height: 0.85;
+      letter-spacing: 0px;
+      text-transform: uppercase;
+      animation: slideUp 0.9s 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
     .right {
-      border-left: none;
-      border-top: 1px solid rgba(255,255,255,0.15);
-      padding-left: 0;
-      padding-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 2rem;
+      padding-left: clamp(1rem, 3vw, 3rem);
+      border-left: 1px solid rgba(255, 255, 255, 0.15);
+      animation: slideUp 0.9s 0.1s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
-  }
-</style>
+
+    .badge {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--white-60);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 18px;
+      border-radius: 999px;
+    }
+
+    .headline {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(3rem, 8vw, 7.5rem);
+      line-height: 0.9;
+      text-transform: uppercase;
+      letter-spacing: -2px;
+    }
+
+    .headline .muted {
+      color: var(--white-60);
+    }
+
+    .description {
+      font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+      line-height: 1.7;
+      color: var(--white-60);
+      max-width: 380px;
+    }
+
+    .domain-link {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: clamp(1rem, 1.5vw, 1.3rem);
+      letter-spacing: 1px;
+      color: var(--white);
+      text-decoration: none;
+      border-bottom: 1.5px solid rgba(255, 255, 255, 0.4);
+      padding-bottom: 2px;
+      transition: border-color 0.2s;
+    }
+
+    .domain-link:hover {
+      border-color: white;
+    }
+
+    .bottom {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 1.5rem;
+      animation: slideUp 0.9s 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .insta-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--white-60);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .insta-link:hover {
+      color: white;
+    }
+
+    .insta-icon {
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid rgba(255, 255, 255, 0.4);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .insta-icon svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    .footer-note {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.35);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    @media (max-width: 680px) {
+
+      html,
+      body {
+        overflow: auto;
+      }
+
+      .page {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        height: auto;
+        min-height: 100vh;
+      }
+
+      .right {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+        padding-left: 0;
+        padding-top: 2rem;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<div class="accent-dot d1"></div>
-<div class="accent-dot d2"></div>
-<div class="accent-dot d3"></div>
+  <div class="accent-dot d1"></div>
+  <div class="accent-dot d2"></div>
+  <div class="accent-dot d3"></div>
 
-<div class="bg-layer">
-  <div class="bg-word">COMING<br>SOON</div>
-</div>
-
-<main class="page">
-
-  <div class="left">
-    <div class="logo-grid">
-      <div class="ring r-gold"></div>
-      <div class="ring r-red"></div>
-      <div class="ring r-blue"></div>
-      <div class="ring r-blue"></div>
-      <div class="ring r-gold"></div>
-      <div class="ring r-red"></div>
-      <div class="ring r-red"></div>
-      <div class="ring r-blue"></div>
-      <div class="ring r-gold"></div>
-    </div>
-    <h1 class="event-title">Kerala<br>Education<br>Festival</h1>
+  <div class="bg-layer">
+    <div class="bg-word">COMING<br>SOON</div>
   </div>
 
-  <div class="right">
-    <div class="headline">
-      <div>Coming</div>
-      <div class="muted">Soon...</div>
-    </div>
-    <p class="description">
-      Kerala's biggest celebration of education is on its way.
-      Something extraordinary is being built — stay tuned for the big reveal.
-    </p>
-  </div>
+  <main class="page">
 
-  <div class="bottom">
-    <a href="https://instagram.com/kerala_education_fest" target="_blank" class="insta-link">
-      <div class="insta-icon">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-        </svg>
+    <div class="left">
+      <div class="logo-grid">
+        <div class="ring r-gold"></div>
+        <div class="ring r-red"></div>
+        <div class="ring r-blue"></div>
+        <div class="ring r-blue"></div>
+        <div class="ring r-gold"></div>
+        <div class="ring r-red"></div>
+        <div class="ring r-red"></div>
+        <div class="ring r-blue"></div>
+        <div class="ring r-gold"></div>
       </div>
-    </a>
-    <span class="footer-note">Kerala · India</span>
-  </div>
+      <h1 class="event-title">Kerala<br>Education<br>Festival</h1>
+    </div>
 
-</main>
+    <div class="right">
+      <div class="headline">
+        <div>Coming</div>
+        <div class="muted">Soon...</div>
+      </div>
+      <p class="description">
+        Kerala's biggest celebration of education is on its way.
+        Something extraordinary is being built — stay tuned for the big reveal.
+      </p>
+    </div>
+
+    <div class="bottom">
+      <a href="https://instagram.com/kerala_education_fest" target="_blank" class="insta-link">
+        <div class="insta-icon">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+        </div>
+      </a>
+      <span class="footer-note">Kerala · India</span>
+    </div>
+
+  </main>
 </body>
+
 </html>
